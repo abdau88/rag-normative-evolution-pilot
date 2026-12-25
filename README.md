@@ -1,4 +1,4 @@
-# Dokumentasi Pipeline Eksperimen Pilot Study RAG (SE4AI) — Tahap 1 hingga 5 (V4)
+# Pola Kegagalan RAG pada Dokumen Normatif yang Berevolusi: Pilot Study Peraturan Akademik PNC 2020–2025
 
 Panduan teknis ringkas mengenai alur pengujian diagnostik, pelokalan kesalahan, uji ketahanan rekayasa, dan audit metrik evaluasi sistem Retrieval-Augmented Generation (RAG) pada dokumen peraturan yang berubah versi.
 
