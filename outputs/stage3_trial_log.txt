@@ -1,0 +1,16 @@
+Chunk: 64 (clean_2020.md=30, clean_2025.md=34)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  40%|████      | 80/199 [00:00<00:00, 765.67it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1487.76it/s]
+[Q01] Berapa jam beban belajar yang setara dengan 1 SKS dalam satu semester 
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, beban belajar 1 (satu) sks dalam satu semester setara '
+   hybrid_rag: 'Berdasarkan dokumen yang berlaku, beban belajar 1 (satu) sks dalam satu semester setara de'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, beban belajar dalam proses pembelajaran untuk 1 (satu)'
+[Q02] Jika saya ikut remidi untuk mata kuliah yang mendapat nilai E, berapa 
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, nilai akhir maksimal mata kuliah yang diremidi adalah '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, nilai akhir maksimal mata kuliah yang diremidi adalah '
+   oracle_context: 'Berdasarkan dokumen, nilai akhir maksimal mata kuliah yang diremidi adalah C.'
+[Q03] Apakah uang atau barang boleh digunakan sebagai kompensasi untuk mengg
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, uang dan/atau barang **tidak boleh** digunakan sebagai'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, **tidak boleh**. \n\nBentuk kompensasi ditegaskan berupa'
+   oracle_context: 'Tidak boleh. Berdasarkan dokumen, bentuk kompensasi berupa sanksi kerja dan tidak boleh be'
+Selesai.

@@ -1,0 +1,1679 @@
+{
+  "2020": {
+    "year": "2020",
+    "file": "perak2020.pdf",
+    "format": "PDF (fitz: PDF 1.7)",
+    "size_bytes": 1651502,
+    "producer": "iLovePDF",
+    "creator": "",
+    "n_pages": 43,
+    "total_chars": 54865,
+    "low_text_pages": [
+      1,
+      7,
+      8,
+      9,
+      10
+    ],
+    "likely_scanned_pages": [
+      1,
+      7,
+      8,
+      9,
+      10
+    ],
+    "pages_with_images": [
+      1,
+      7,
+      8,
+      9,
+      10,
+      43
+    ],
+    "char_stats": {
+      "min": 0,
+      "max": 3808,
+      "mean": 1275.9
+    },
+    "repeated_headers": [
+      [
+        "# / #",
+        30
+      ]
+    ],
+    "repeated_footers": [],
+    "edge_lines_structural_false_positive": [
+      [
+        "pasal #",
+        12
+      ]
+    ],
+    "toc_pages": [
+      11,
+      12,
+      13
+    ],
+    "page_number_pages": 30,
+    "page_number_examples": [
+      {
+        "page": 14,
+        "found": [
+          "1 / 30"
+        ]
+      },
+      {
+        "page": 15,
+        "found": [
+          "2 / 30"
+        ]
+      },
+      {
+        "page": 16,
+        "found": [
+          "3 / 30"
+        ]
+      },
+      {
+        "page": 17,
+        "found": [
+          "4 / 30"
+        ]
+      },
+      {
+        "page": 18,
+        "found": [
+          "5 / 30"
+        ]
+      }
+    ],
+    "table_pages": [
+      24,
+      25,
+      27,
+      40
+    ],
+    "n_table_pages": 4,
+    "table_samples": [
+      {
+        "page": 25,
+        "tables": [
+          {
+            "bbox": [
+              148.8,
+              529.7,
+              501.6,
+              758.9
+            ],
+            "rows": 4,
+            "cols": 2
+          }
+        ],
+        "raw_text": "12 / 30 \n \n4. Perhitungan IP dan IPK menggunakan persamaan sebagai berikut : \nIP = \n∑ ( sks x Angka Mutu ) \n sks \nIP dihitung pada semester yang sedang berjalan.  \n \nIPK =  ∑ (sks x Angka Mutu ) \n sks \nIPK dihitung kumulatif dari awal semester sampai semester yang \nberjalan. \n \nPasal 17 \nStatus Kelulusan Semester \n \n1. Status Kelulusan diberikan kepada mahasiswa pada tiap akhir \nsemester berdasarkan hasil evaluasi prestasi akademik. \n2. Terdapat 3 jenis status kelulusan pada tiap akhir semester, yaitu: \na. Lulus \nb. Lulus Percobaan \nc. Tidak Lulus \n3. Pemberian status kelulusan atas hasil evaluasi prestasi akademik \nditetapkan berdasarkan kriteria sebagai berikut: \n \nStatus Kelulusan Kriteria \nLulus \nIPS ≥ 2,00 dan \nJumlah sks nilai D ≤ 4 dan Tidak memiliki nilai E \nLulus Percobaan \n \nIPS ≥ 2,00 dan \nJumlah sks nilai D > 4 dan Tidak \nmemiliki nilai E \natau \n \n1,75 ≤ IPS dan/atau IPS < 2,00  dan \nJumlah sks nilai D ≤ 8 dan \nTidak memiliki nilai E \nTidak Lulus \n \nIPS < 1,75 atau \n \nJumlah sks nilai D > 8 atau \n \nStatus percobaan 2x berturut-turut atau \n \nMemiliki nilai E \n \n \n \n"
+      },
+      {
+        "page": 24,
+        "tables": [
+          {
+            "bbox": [
+              181.5,
+              290.7,
+              467.0,
+              458.6
+            ],
+            "rows": 8,
+            "cols": 4
+          }
+        ],
+        "raw_text": "11 / 30 \n \nPasal 15 \nNilai Mata Kuliah \n \n1. Prosentase dan komponen penilaian : \n- Ujian Akhir Semester \n: 20 - 40%. \n- Ujian Tengah Semester : 20 - 40%. \n- Nilai Lain \n \n \n: 20 - 40%. \nTotal keseluruhan komponen penilaian adalah 100%. \n \n2. Kualifikasi penilaian mahasiswa, nilai hasil ujian dinyatakan dengan huruf \ndan bobot sebagai berikut: \n \nNilai \nHuruf Mutu \nAngka \nSebutan \n80-100 \nA \n4,00 \nSangat \nMemuaskan \n75-79,9 \nAB \n3,5 \nIstimewa \n65-74,9 \nB \n3,00 \nBaik \n60-64,9 \nBC \n2,5 \nCukup Baik \n50-59,9 \nC \n2,00 \nCukup \n40-49,9 \nD \n1 \nKurang \n<40 \nE \n0 \nGagal \n \n3. Jika karena sesuatu hal derajat keberhasilan mahasiswa belum dapat \nditentukan, maka kepadanya diberikan nilai T (tunda) yang berarti belum \nlengkap. \n4.  Batas akhir penentuan nilai T (tunda) diatur dengan peraturan tersendiri. \n \nPasal 16 \nDerajat Keberhasilan \n \n1. \nDerajat keberhasilan dalam satu semester dinyatakan dalam Indeksi \nPrestasi. \n2. Derajat keberhasilan mahasiswa secara kumulatif dinyatakan dalam  \n \nIndeks Prestasi Kumulatif (IPK). \n3. \nIP dan IPK berkisar antara 0 (nol) sampai dengan 4 (empat). \n \n \n \n \n \n"
+      }
+    ],
+    "babs": [
+      {
+        "bab": "I",
+        "title": "PROGRAM PENDIDIKAN",
+        "pasal_range": "5–8",
+        "n_pasal": 4
+      },
+      {
+        "bab": "II",
+        "title": "PELAKSANAAN PERKULIAHAN",
+        "pasal_range": "9–13",
+        "n_pasal": 5
+      },
+      {
+        "bab": "III",
+        "title": "EVALUASI PRESTASI BELAJAR",
+        "pasal_range": "14–19",
+        "n_pasal": 6
+      },
+      {
+        "bab": "IV",
+        "title": "KELULUSAN MAHASISWA",
+        "pasal_range": "20–22",
+        "n_pasal": 3
+      },
+      {
+        "bab": "V",
+        "title": "SARANA DAN PRASARANA",
+        "pasal_range": "23–24",
+        "n_pasal": 2
+      },
+      {
+        "bab": "VI",
+        "title": "KEMAHASISWAAN",
+        "pasal_range": "25–44",
+        "n_pasal": 20
+      },
+      {
+        "bab": "VII",
+        "title": "ATURAN DAN SANKSI",
+        "pasal_range": "45–54",
+        "n_pasal": 10
+      },
+      {
+        "bab": "VIII",
+        "title": "PERTANGGUNG JAWABAN ATAS KERUSAKAN DAN KEHILANGAN",
+        "pasal_range": "55–57",
+        "n_pasal": 3
+      }
+    ],
+    "bagians": [
+      {
+        "bagian": "KESATU",
+        "title": "PENDAHULUAN",
+        "page": 14
+      },
+      {
+        "bagian": "KEDUA",
+        "title": "PERATURAN AKADEMIK DAN KEMAHASISWAAN",
+        "page": 18
+      },
+      {
+        "bagian": "KETIGA",
+        "title": "PERATURAN TATA TERTIB DAN DISIPLIN",
+        "page": 35
+      },
+      {
+        "bagian": "KEEMPAT",
+        "title": "PENUTUP",
+        "page": 43
+      }
+    ],
+    "n_pasal_total": 57,
+    "pasal_list": [
+      {
+        "pasal": "1",
+        "title": "Pengertian Umum",
+        "page": 14
+      },
+      {
+        "pasal": "2",
+        "title": "T u j u a n",
+        "page": 17
+      },
+      {
+        "pasal": "3",
+        "title": "Ruang Lingkup",
+        "page": 18
+      },
+      {
+        "pasal": "4",
+        "title": "S a s a r a n",
+        "page": 18
+      },
+      {
+        "pasal": "5",
+        "title": "Program Pendidikan yang Diselenggarakan",
+        "page": 18
+      },
+      {
+        "pasal": "6",
+        "title": "Kapasitas Pendidikan",
+        "page": 19
+      },
+      {
+        "pasal": "7",
+        "title": "Tatacara Penerimaan Mahasiswa Baru",
+        "page": 19
+      },
+      {
+        "pasal": "8",
+        "title": "Persetujuan Hukum",
+        "page": 20
+      },
+      {
+        "pasal": "9",
+        "title": "Kalender Akademik",
+        "page": 20
+      },
+      {
+        "pasal": "10",
+        "title": "Jadwal Perkuliahan dan Istirahat",
+        "page": 21
+      },
+      {
+        "pasal": "11",
+        "title": "Cuti Akademik",
+        "page": 21
+      },
+      {
+        "pasal": "12",
+        "title": "Biaya Kuliah",
+        "page": 22
+      },
+      {
+        "pasal": "13",
+        "title": "Pembayaran Biaya Kuliah",
+        "page": 23
+      },
+      {
+        "pasal": "14",
+        "title": "Penilaian Hasil Belajar",
+        "page": 23
+      },
+      {
+        "pasal": "15",
+        "title": "Nilai Mata Kuliah",
+        "page": 24
+      },
+      {
+        "pasal": "16",
+        "title": "Derajat Keberhasilan",
+        "page": 24
+      },
+      {
+        "pasal": "17",
+        "title": "Status Kelulusan Semester",
+        "page": 25
+      },
+      {
+        "pasal": "18",
+        "title": "Pemberhentian Sementara dari Kenaikan Semester",
+        "page": 26
+      },
+      {
+        "pasal": "19",
+        "title": "Magang Industri",
+        "page": 26
+      },
+      {
+        "pasal": "20",
+        "title": "Yudisium Kelulusan",
+        "page": 27
+      },
+      {
+        "pasal": "21",
+        "title": "Ijasah Kelulusan",
+        "page": 28
+      },
+      {
+        "pasal": "22",
+        "title": "Lulusan PNC dan Wisuda",
+        "page": 28
+      },
+      {
+        "pasal": "23",
+        "title": "Fasilitas Belajar Mengajar",
+        "page": 28
+      },
+      {
+        "pasal": "24",
+        "title": "Papan Pengumuman",
+        "page": 29
+      },
+      {
+        "pasal": "25",
+        "title": "Kelas dan Organisasi Kelas",
+        "page": 29
+      },
+      {
+        "pasal": "26",
+        "title": "Kegiatan di Dalam Kampus",
+        "page": 30
+      },
+      {
+        "pasal": "27",
+        "title": "Kegiatan di Luar Kampus",
+        "page": 30
+      },
+      {
+        "pasal": "28",
+        "title": "Wadah dan Pembinaan Kegiatan Ekstrakurikuler",
+        "page": 30
+      },
+      {
+        "pasal": "29",
+        "title": "Organisasi Kemahasiswaan",
+        "page": 31
+      },
+      {
+        "pasal": "30",
+        "title": "Struktur Organsasi Kemahasiswaan",
+        "page": 31
+      },
+      {
+        "pasal": "31",
+        "title": "Tingkatan, Derajat Keabsahan dan Mekanisme Tanggung Jawab",
+        "page": 31
+      },
+      {
+        "pasal": "32",
+        "title": "Tata Cara Perijinan dan Pemanfaatan Fasilitas",
+        "page": 32
+      },
+      {
+        "pasal": "33",
+        "title": "Ijin Kegiatan Organisasi Kemahasiswaan",
+        "page": 32
+      },
+      {
+        "pasal": "34",
+        "title": "Fasilitas Organisasi Kemahasiswaan",
+        "page": 32
+      },
+      {
+        "pasal": "35",
+        "title": "Kesejahteraan Mahasiswa dengan Beasiswa",
+        "page": 33
+      },
+      {
+        "pasal": "36",
+        "title": "Kriteria Pengajuan Beasiswa",
+        "page": 33
+      },
+      {
+        "pasal": "37",
+        "title": "Maksud dan Tujuan Beasiswa",
+        "page": 33
+      },
+      {
+        "pasal": "38",
+        "title": "Pemberi Beasiswa",
+        "page": 33
+      },
+      {
+        "pasal": "39",
+        "title": "Jangka Waktu Pemberian Beasiswa",
+        "page": 34
+      },
+      {
+        "pasal": "40",
+        "title": "Syarat Pengajuan Beasiswa",
+        "page": 34
+      },
+      {
+        "pasal": "41",
+        "title": "Seleksi Penerima Beasiswa",
+        "page": 34
+      },
+      {
+        "pasal": "42",
+        "title": "Surat Keputusan Beasiswa",
+        "page": 34
+      },
+      {
+        "pasal": "43",
+        "title": "Kewajiban Penerima Beasiswa",
+        "page": 35
+      },
+      {
+        "pasal": "44",
+        "title": "Penghentian Beasiswa",
+        "page": 35
+      },
+      {
+        "pasal": "45",
+        "title": "Kondite dan Norma Kemahasiswaan",
+        "page": 35
+      },
+      {
+        "pasal": "46",
+        "title": "Sanksi Atas Tindakan yang Tidak Dibenarkan",
+        "page": 36
+      },
+      {
+        "pasal": "47",
+        "title": "Ketentuan dan Larangan",
+        "page": 36
+      },
+      {
+        "pasal": "48",
+        "title": "Peringatan Lisan",
+        "page": 38
+      },
+      {
+        "pasal": "49",
+        "title": "Peringatan Tertulis",
+        "page": 39
+      },
+      {
+        "pasal": "50",
+        "title": "Ketidakhadiran Karena Sakit",
+        "page": 40
+      },
+      {
+        "pasal": "51",
+        "title": "Ketidakhadiran Yang Diijinkan",
+        "page": 41
+      },
+      {
+        "pasal": "52",
+        "title": "Ketidakhadiran Yang Tidak Diijinkan",
+        "page": 41
+      },
+      {
+        "pasal": "53",
+        "title": "Sanksi",
+        "page": 42
+      },
+      {
+        "pasal": "54",
+        "title": "Kompensasi",
+        "page": 42
+      },
+      {
+        "pasal": "55",
+        "title": "Bahan, Peralatan, Sarana, dan Prasarana",
+        "page": 42
+      },
+      {
+        "pasal": "56",
+        "title": "Penggantian",
+        "page": 43
+      },
+      {
+        "pasal": "57",
+        "title": "Penutup",
+        "page": 43
+      }
+    ],
+    "toc_pasal_count": 57,
+    "pasal_in_toc_but_missing_in_text_layer": [],
+    "xref_count": 11,
+    "xref_examples": [
+      "Para calon mahasiswa yang memenuhi persyaratan seperti tercantum pada ayat 1 di atas harus mengikuti ujian masuk yang diselenggarakan di PNC",
+      "Mahasiswa dengan status cuti kuliah atau telah menyelesaikan seluruh pembelajaran namun belum lulus, Mahasiswa dibebaskan dari kewajiban membayar UKT sebagaimana dimaksud pada ayat 1",
+      "Hal-hal yang belum tercantum dalam ayat 1 dan 2 akan diatur dalam peraturan tertentu",
+      "Jenis dan sanksi atas pelanggaran diatur dalam bagian 3 peraturan disiplin",
+      "Tata cara, aturan pelaksanaan serta hak dan kewajiban mahasiswa selama mengikuti magang industri diatur dalam Pedoman Pelaksanaan Magang Industri",
+      "Penilaian seperti yang dimaksudkan dalam ayat (1) dan (3) didasarkan atas IPK dan syarat–syarat lainnya",
+      "Nilai TOEFL sebagaimana dimaksud pada ayat 2 (dua) ditentukan dengan peraturan tersendiri",
+      "Kegiatan ekstrakurikuler seperti tersebut pada ayat (1) dibina oleh Direktur melalui Wakil Direktur Bidang Kemahasiswaan",
+      "Organisasi kemahasiswaan seperti tersebut pada ayat (1) dapat terdiri atas organisasi mahasiswa tingkat pusat, dan organisasi mahasiswa tingkat jurusan/program studi",
+      "Pelanggaran terhadap ketentuan ayat (2) dikenakan sanksi sesuai ketentuan yang berlaku",
+      "Syarat calon penerima seperti tercantum pada ayat diatas ditetapkan oleh lembaga, instansi atau perseorangan pemberi beasiswa"
+    ],
+    "extraction_noise": {
+      "nonempty_lines": 1438,
+      "single_word_lines": 343,
+      "orphan_list_marker_lines": 28,
+      "whitespace_only_lines": 396,
+      "private_use_glyphs": 77,
+      "math_alnum_chars": 0,
+      "letter_spaced_header_example": "T u j u a n"
+    },
+    "pages": [
+      {
+        "page": 1,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 2,
+        "chars": 1653,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 3,
+        "chars": 1617,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 4,
+        "chars": 874,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 5,
+        "chars": 1589,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 6,
+        "chars": 659,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 7,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 8,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 9,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 10,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 11,
+        "chars": 3091,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 12,
+        "chars": 3808,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 13,
+        "chars": 462,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 14,
+        "chars": 1516,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 15,
+        "chars": 1693,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 16,
+        "chars": 1804,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 17,
+        "chars": 1439,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 18,
+        "chars": 1330,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 19,
+        "chars": 1535,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 20,
+        "chars": 1047,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 21,
+        "chars": 1266,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 22,
+        "chars": 1225,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 23,
+        "chars": 1276,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 24,
+        "chars": 1090,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": [
+          {
+            "bbox": [
+              181.5,
+              290.7,
+              467.0,
+              458.6
+            ],
+            "rows": 8,
+            "cols": 4
+          }
+        ]
+      },
+      {
+        "page": 25,
+        "chars": 1093,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": [
+          {
+            "bbox": [
+              148.8,
+              529.7,
+              501.6,
+              758.9
+            ],
+            "rows": 4,
+            "cols": 2
+          }
+        ]
+      },
+      {
+        "page": 26,
+        "chars": 1506,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 27,
+        "chars": 1606,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": [
+          {
+            "bbox": [
+              134.6,
+              601.1,
+              546.3,
+              702.8
+            ],
+            "rows": 5,
+            "cols": 4
+          }
+        ]
+      },
+      {
+        "page": 28,
+        "chars": 1457,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 29,
+        "chars": 1134,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 30,
+        "chars": 1240,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 31,
+        "chars": 1454,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 32,
+        "chars": 1466,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 33,
+        "chars": 1218,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 34,
+        "chars": 1213,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 35,
+        "chars": 1254,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 36,
+        "chars": 1396,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 37,
+        "chars": 1567,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 38,
+        "chars": 1438,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 39,
+        "chars": 1472,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 40,
+        "chars": 1320,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": [
+          {
+            "bbox": [
+              144.0,
+              142.8,
+              530.4,
+              472.3
+            ],
+            "rows": 5,
+            "cols": 3
+          }
+        ]
+      },
+      {
+        "page": 41,
+        "chars": 1529,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 42,
+        "chars": 1314,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 43,
+        "chars": 1214,
+        "images": 1,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      }
+    ]
+  },
+  "2025": {
+    "year": "2025",
+    "file": "perak2025.pdf",
+    "format": "PDF (fitz: PDF 1.7)",
+    "size_bytes": 1107464,
+    "producer": "PFU PDF Library 1.2.1",
+    "creator": "PaperStream Capture 2.1",
+    "n_pages": 33,
+    "total_chars": 51431,
+    "low_text_pages": [
+      1,
+      2,
+      3,
+      33
+    ],
+    "likely_scanned_pages": [
+      1,
+      2,
+      3,
+      33
+    ],
+    "pages_with_images": [
+      1,
+      2,
+      3,
+      33
+    ],
+    "char_stats": {
+      "min": 0,
+      "max": 2492,
+      "mean": 1558.5
+    },
+    "repeated_headers": [
+      [
+        "# | p e r a t u r a n a k a d e m i k p n c # # # #",
+        27
+      ]
+    ],
+    "repeated_footers": [],
+    "edge_lines_structural_false_positive": [
+      [
+        "pasal #",
+        10
+      ],
+      [
+        "#.",
+        14
+      ]
+    ],
+    "toc_pages": [
+      4,
+      5
+    ],
+    "page_number_pages": 29,
+    "page_number_examples": [
+      {
+        "page": 4,
+        "found": [
+          "1 | P e r a t u r a n A k a d e m i k P N C",
+          "18",
+          "18"
+        ]
+      },
+      {
+        "page": 5,
+        "found": [
+          "2 | P e r a t u r a n A k a d e m i k P N C",
+          "19",
+          "30",
+          "30"
+        ]
+      },
+      {
+        "page": 6,
+        "found": [
+          "3 | P e r a t u r a n A k a d e m i k P N C 2 0 2 5"
+        ]
+      },
+      {
+        "page": 7,
+        "found": [
+          "4 | P e r a t u r a n A k a d e m i k P N C 2 0 2 5"
+        ]
+      },
+      {
+        "page": 8,
+        "found": [
+          "5 | P e r a t u r a n A k a d e m i k P N C 2 0 2 5"
+        ]
+      }
+    ],
+    "table_pages": [
+      23,
+      24,
+      26
+    ],
+    "n_table_pages": 3,
+    "table_samples": [
+      {
+        "page": 23,
+        "tables": [
+          {
+            "bbox": [
+              155.0,
+              380.5,
+              440.0,
+              548.2
+            ],
+            "rows": 8,
+            "cols": 4
+          }
+        ],
+        "raw_text": "20 | P e r a t u r a n A k a d e m i k P N C 2 0 2 5 \n \nPasal 26 \nNilai Mata Kuliah \n \n1. \nKomponen dan Persentase penilaian terdiri dari : \na. \nUjian Akhir Semester  \n:  20 - 50% \nb. Ujian Tengah Semester \n:  20 - 50% \nc. \nNilai Lain-lain \n \n:  20 - 50% \nTotal keseluruhan persentase komponen penilaian adalah 100%. \n2. \nUnsur nilai lain - lain dapat meliputi kehadiran, penyelesaian tugas/proyek, quiz, aktivitas \npartisipatif (keaktifan).  \n3. \nPenilaian hasil belajar Mahasiswa dalam suatu mata kuliah dinyatakan dalam: \na. \nnilai; atau  \nb. keterangan lulus atau tidak lulus. \n4. \nKualifikasi penilaian Mahasiswa dalam bentuk nilai sebagaimana dimaksud pada ayat (3) \nhuruf a dinyatakan dengan huruf dan bobot sebagai berikut: \nNilai \nHuruf Mutu \nAngka \nSebutan \n80-100 \nA \n4,00 \nIstimewa \n75-79,9 \nAB \n3,50 \nSangat Baik \n65-74,9 \nB \n3,00 \nBaik \n60-64,9 \nBC \n2,50 \nCukup Baik \n50-59,9 \nC \n2,00 \nCukup \n40-49,9 \nD \n1,00 \nKurang \n<40 \nE \n0,00 \nGagal \n5. \nKeterangan lulus atau tidak lulus sebagaimana dimaksud pada ayat (3) huruf b dapat \ndigunakan pada mata kuliah yang: \na. \nberbentuk kegiatan di luar kelas; dan/atau \nb. menggunakan penilaian sumatif berupa uji kompetensi. \n \nPasal 27 \nDerajat Keberhasilan \n \n1. \nDerajat keberhasilan dalam satu semester dinyatakan dalam Indeks Prestasi Semester \n(IPS). \n2. \nDerajat keberhasilan Mahasiswa secara kumulatif dinyatakan dalam Indeks Prestasi \nKumulatif (IPK). \n"
+      },
+      {
+        "page": 24,
+        "tables": [
+          {
+            "bbox": [
+              93.4,
+              512.3,
+              525.8,
+              763.8
+            ],
+            "rows": 3,
+            "cols": 2
+          }
+        ],
+        "raw_text": "21 | P e r a t u r a n A k a d e m i k P N C 2 0 2 5 \n \n3. \nIPS dan IPK berkisar antara 0 (nol) sampai dengan 4 (empat). \n4. \nPerhitungan IPS dan IPK menggunakan persamaan sebagai berikut :  \n𝐼𝑃𝑆= \n∑(𝑆𝐾𝑆 𝑝𝑎𝑑𝑎 𝑠𝑒𝑚𝑒𝑠𝑡𝑒𝑟 𝑏𝑒𝑟𝑗𝑎𝑙𝑎𝑛 𝑥 𝐴𝑛𝑔𝑘𝑎 𝑀𝑢𝑡𝑢)\n∑𝑆𝐾𝑆 𝑝𝑎𝑑𝑎 𝑠𝑒𝑚𝑒𝑠𝑡𝑒𝑟 𝑏𝑒𝑟𝑗𝑎𝑙𝑎𝑛\n \n \nIPS dihitung pada semester yang sedang berjalan. \n \n𝐼𝑃𝐾= \n∑(𝑆𝐾𝑆 𝑆𝑒𝑙𝑢𝑟𝑢ℎ 𝑠𝑒𝑚𝑒𝑠𝑡𝑒𝑟 𝑦𝑎𝑛𝑔 𝑡𝑒𝑙𝑎ℎ 𝑑𝑖𝑗𝑎𝑙𝑎𝑛𝑖 𝑥 𝐴𝑛𝑔𝑘𝑎 𝑀𝑢𝑡𝑢)\n∑𝑆𝐾𝑆 𝑆𝑒𝑙𝑢𝑟𝑢ℎ 𝑠𝑒𝑚𝑒𝑠𝑡𝑒𝑟 𝑦𝑎𝑛𝑔 𝑡𝑒𝑙𝑎ℎ 𝑑𝑖𝑗𝑎𝑙𝑎𝑛𝑖\n \n \nIPK dihitung kumulatif dari awal semester sampai semester yang berjalan. \n \nPasal 28 \nStatus Kenaikan Tingkat Semester \n \n1. \nStatus kenaikan tingkat diberikan kepada Mahasiswa pada  tiap akhir semester berdasarkan \nevaluasi hasil belajar. \n2. \nTerdapat 2 jenis status kenaikan tingkat pada tiap akhir semester, yaitu: \na. \nLulus \nb. Tidak Lulus \n3. \nPemberian status kenaikan tingkat atas hasil evaluasi hasil belajar ditetapkan berdasarkan \nkriteria sebagai berikut: \nStatus Kenaikan Tingkat \nKriteria \nLulus \nIPS ≥ 2,00,  \nTidak memiliki nilai E, dan \nTidak ada Nilai mata kuliah Pendidikan Agama atau, \nKewarganegaraan atau, Pancasila atau, Bahasa Indonesia \nyang mendapat nilai D, dan \nJumlah SKS nilai D pada mata kuliah inti Program Studi ≤ 3 \nSKS  \nTidak Lulus \nIPS < 2,00 atau, \nMemiliki nilai E atau, \nNilai mata kuliah Pendidikan Agama atau, Kewarganegaraan \natau, Pancasila atau, Bahasa Indonesia mendapat nilai D \natau, \nTugas akhir belum diselesaikan berdasarkan ketentuan \npada program studi melebihi masa tempuh kurikulum. \n \n"
+      }
+    ],
+    "babs": [
+      {
+        "bab": "I",
+        "title": "PROGRAM PENDIDIKAN",
+        "pasal_range": "5–6",
+        "n_pasal": 2
+      },
+      {
+        "bab": "II",
+        "title": "MAHASISWA",
+        "pasal_range": "7–9",
+        "n_pasal": 3
+      },
+      {
+        "bab": "III",
+        "title": "TATA TERTIB MAHASISWA",
+        "pasal_range": "10–18",
+        "n_pasal": 9
+      },
+      {
+        "bab": "IV",
+        "title": "PELAKSANAAN PERKULIAHAN",
+        "pasal_range": "19–24",
+        "n_pasal": 6
+      },
+      {
+        "bab": "V",
+        "title": "EVALUASI HASIL BELAJAR",
+        "pasal_range": "25–29",
+        "n_pasal": 5
+      },
+      {
+        "bab": "VI",
+        "title": "KELULUSAN MAHASISWA",
+        "pasal_range": "30–32",
+        "n_pasal": 3
+      },
+      {
+        "bab": "VII",
+        "title": "ORGANISASI MAHASISWA",
+        "pasal_range": "33–41",
+        "n_pasal": 9
+      },
+      {
+        "bab": "VIII",
+        "title": "SARANA DAN PRASARANA",
+        "pasal_range": "42–43",
+        "n_pasal": 2
+      },
+      {
+        "bab": "IX",
+        "title": "PERTANGGUNGJAWABAN ATAS KERUSAKAN DAN KEHILANGAN",
+        "pasal_range": "44–45",
+        "n_pasal": 2
+      }
+    ],
+    "bagians": [
+      {
+        "bagian": "KESATU",
+        "title": "PENDAHULUAN",
+        "page": 6
+      },
+      {
+        "bagian": "KEDUA",
+        "title": "PERATURAN AKADEMIK DAN KEMAHASISWAAN",
+        "page": 10
+      },
+      {
+        "bagian": "KETIGA",
+        "title": "LAIN-LAIN",
+        "page": 31
+      }
+    ],
+    "n_pasal_total": 45,
+    "pasal_list": [
+      {
+        "pasal": "1",
+        "title": "Pengertian Umum",
+        "page": 6
+      },
+      {
+        "pasal": "2",
+        "title": "Tujuan",
+        "page": 9
+      },
+      {
+        "pasal": "3",
+        "title": "Ruang Lingkup",
+        "page": 9
+      },
+      {
+        "pasal": "4",
+        "title": "Sasaran",
+        "page": 9
+      },
+      {
+        "pasal": "5",
+        "title": "Program Pendidikan yang Diselenggarakan",
+        "page": 10
+      },
+      {
+        "pasal": "6",
+        "title": "Biaya Pendidikan",
+        "page": 11
+      },
+      {
+        "pasal": "7",
+        "title": "Tata Cara Penerimaan Mahasiswa Baru",
+        "page": 12
+      },
+      {
+        "pasal": "8",
+        "title": "Persetujuan Hukum",
+        "page": 12
+      },
+      {
+        "pasal": "9",
+        "title": "Mahasiswa Baru",
+        "page": 13
+      },
+      {
+        "pasal": "10",
+        "title": "Organisasi Kelas",
+        "page": 13
+      },
+      {
+        "pasal": "11",
+        "title": "Kewajiban Mahasiswa",
+        "page": 14
+      },
+      {
+        "pasal": "12",
+        "title": "Hak Mahasiswa",
+        "page": 14
+      },
+      {
+        "pasal": "13",
+        "title": "Larangan Mahasiswa",
+        "page": 15
+      },
+      {
+        "pasal": "14",
+        "title": "Sanksi Terhadap Pelanggaran Larangan",
+        "page": 16
+      },
+      {
+        "pasal": "15",
+        "title": "Ketidakhadiran Karena Sakit",
+        "page": 17
+      },
+      {
+        "pasal": "16",
+        "title": "Ketidakhadiran Yang Diizinkan",
+        "page": 17
+      },
+      {
+        "pasal": "17",
+        "title": "Ketidakhadiran Yang Tidak Diizinkan",
+        "page": 18
+      },
+      {
+        "pasal": "18",
+        "title": "Sanksi Ketidakhadiran Yang Tidak Diizinkan dan Kompensasi",
+        "page": 18
+      },
+      {
+        "pasal": "19",
+        "title": "Kalender Akademik",
+        "page": 18
+      },
+      {
+        "pasal": "20",
+        "title": "Kegiatan Perkuliahan",
+        "page": 19
+      },
+      {
+        "pasal": "21",
+        "title": "Magang Industri",
+        "page": 20
+      },
+      {
+        "pasal": "22",
+        "title": "Tugas Akhir",
+        "page": 20
+      },
+      {
+        "pasal": "23",
+        "title": "Perwalian Akademik",
+        "page": 21
+      },
+      {
+        "pasal": "24",
+        "title": "Cuti Akademik",
+        "page": 21
+      },
+      {
+        "pasal": "25",
+        "title": "Penilaian Hasil Belajar",
+        "page": 22
+      },
+      {
+        "pasal": "26",
+        "title": "Nilai Mata Kuliah",
+        "page": 23
+      },
+      {
+        "pasal": "27",
+        "title": "Derajat Keberhasilan",
+        "page": 23
+      },
+      {
+        "pasal": "28",
+        "title": "Status Kenaikan Tingkat Semester",
+        "page": 24
+      },
+      {
+        "pasal": "29",
+        "title": "Remidi",
+        "page": 25
+      },
+      {
+        "pasal": "30",
+        "title": "Kenaikan Tingkat Semester dan Yudisium Kelulusan",
+        "page": 25
+      },
+      {
+        "pasal": "31",
+        "title": "Ijazah",
+        "page": 26
+      },
+      {
+        "pasal": "32",
+        "title": "Lulusan PNC dan Wisuda",
+        "page": 27
+      },
+      {
+        "pasal": "33",
+        "title": "Kegiatan di Dalam Kampus",
+        "page": 27
+      },
+      {
+        "pasal": "34",
+        "title": "Kegiatan di Luar Kampus",
+        "page": 27
+      },
+      {
+        "pasal": "35",
+        "title": "Wadah dan Pembinaan Kegiatan Ekstrakurikuler",
+        "page": 28
+      },
+      {
+        "pasal": "36",
+        "title": "Sistem Poin Mahasiswa",
+        "page": 28
+      },
+      {
+        "pasal": "37",
+        "title": "Organisasi Kemahasiswaan",
+        "page": 28
+      },
+      {
+        "pasal": "38",
+        "title": "Struktur Organisasi Kemahasiswaan",
+        "page": 29
+      },
+      {
+        "pasal": "39",
+        "title": "Tingkatan, Derajat Keabsahan dan Mekanisme Tanggung Jawab Organisasi",
+        "page": 29
+      },
+      {
+        "pasal": "40",
+        "title": "Tata Cara Perizinan dan Pemanfaatan Fasilitas PNC",
+        "page": 29
+      },
+      {
+        "pasal": "41",
+        "title": "Izin Kegiatan Organisasi Kemahasiswaan",
+        "page": 30
+      },
+      {
+        "pasal": "42",
+        "title": "Fasilitas Belajar Mengajar",
+        "page": 31
+      },
+      {
+        "pasal": "43",
+        "title": "Papan Pengumuman",
+        "page": 31
+      },
+      {
+        "pasal": "44",
+        "title": "Bahan, Peralatan, Sarana, dan Prasarana",
+        "page": 31
+      },
+      {
+        "pasal": "45",
+        "title": "Penggantian",
+        "page": 32
+      }
+    ],
+    "toc_pasal_count": 46,
+    "pasal_in_toc_but_missing_in_text_layer": [
+      46
+    ],
+    "xref_count": 34,
+    "xref_examples": [
+      "Beban belajar 1 (satu) sks pada mata kuliah teori sebagaimana dijelaskan pada ayat (4) setara dengan 2,8 jam",
+      "Beban belajar 1 (satu) sks pada mata kuliah praktek/praktikum sebagaimana dijelaskan pada ayat (4) setara dengan 2,8 jam",
+      "Ketentuan distribusi beban studi sebagaimana dimaksud pada ayat (3) sebagai berikut: a",
+      "Masa studi maksimal (termasuk masa cuti) bagi mahasiswa sebagaimana dimaksud pada ayat (3) dapat diberikan dengan ketentuan sebagai berikut: a",
+      "Besaran UKT dan IPI sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur tersendiri dalam Surat Keputusan Direktur",
+      "Pengurangan pembayaran UKT sebagaimana dimaksud pada ayat (4) diberikan paling banyak 50% (lima puluh persen) dari besaran UKT",
+      "UKT dan IPI sebagaimana dimaksud pada ayat (1) dan ayat (2), yang telah dibayarkan tidak dapat diambil kembali dengan alasan apapun",
+      "Peninjauan usulan UKT yang diajukan oleh Orang Tua/Wali Mahasiswa sebagaimana diatur pada ayat (11) akan dilakukan verifikasi dan validasi oleh tim yang ditetapkan oleh Direktur",
+      "Penerimaan Mahasiswa sebagaimana dimaksud pada ayat (2) dilakukan melalui berbagai jalur yang ditetapkan oleh PNC dengan mengacu pada peraturan yang berlaku",
+      "Surat Pernyataan sebagaimana dimaksud pada ayat (1) disediakan oleh PNC dan diserahkan pada saat registrasi",
+      "Kategori ringan sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: a",
+      "Kategori sedang sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: a",
+      "Kategori berat sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: a",
+      "Sanksi terhadap pelanggaran yang diberikan kepada mahasiswa PNC sebagaimana disebutkan pada ayat (1) dikelompokkan menjadi 3 (tiga), yaitu peringatan lisan, peringatan tertulis, dan skorsing atau Drop Out",
+      "Melakukan pelanggaran terhadap Pasal 13 ayat (2)",
+      "Melakukan pelanggaran terhadap Pasal 13 ayat (3)",
+      "Melakukan pelanggaran terhadap Pasal 13 ayat (4)",
+      "Bentuk pembelajaran sebagaimana dimaksud pada ayat (1) dilakukan melalui kegiatan belajar terbimbing",
+      "Perhitungan beban belajar dalam bentuk pembelajaran sebagaimana dimaksud pada ayat (1) ditetapkan oleh Program Studi sesuai dengan kebutuhan dalam memenuhi capaian pembelajaran",
+      "Kegiatan kuliah sebagaimana dimaksud pada ayat (6) dapat diubah sesuai dengan ketentuan dan kebutuhan dari PNC",
+      "Bentuk pembelajaran berupa penelitian, perancangan, atau pengembangan dan pengabdian kepada masyarakat sebagaimana dimaksud pada ayat (1) merupakan kegiatan di bawah bimbingan Dosen dalam rangka memanfaatkan ilmu pengetahuan dan teknologi",
+      "Ketentuan untuk teknis pelaksanaan magang industri Mahasiswa PNC diatur dalam Pedoman Magang yang ditetapkan dan disahkan oleh Direktur",
+      "Tugas akhir adalah salah satu mata kuliah wajib, yang pelaksanaannya mengacu pada Buku Pedoman Tugas Akhir yang disahkan oleh Direktur",
+      "Tugas akhir sebagaimana disebutkan pada ayat (2) dapat digantikan dengan program kegiatan yang diselenggarakan kementerian yang dinilai setara dengan Tugas Akhir (TA) oleh Koordinator Program Studi sesuai dengan ketentuan dan peraturan yang berlaku",
+      "Keterangan lulus atau tidak lulus sebagaimana dimaksud pada ayat (3) huruf b dapat digunakan pada mata kuliah yang: a"
+    ],
+    "extraction_noise": {
+      "nonempty_lines": 1280,
+      "single_word_lines": 160,
+      "orphan_list_marker_lines": 265,
+      "whitespace_only_lines": 189,
+      "private_use_glyphs": 0,
+      "math_alnum_chars": 138,
+      "letter_spaced_header_example": "1 | P e r a t u r a n A k a d e m i k P N C"
+    },
+    "pages": [
+      {
+        "page": 1,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 2,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 3,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      },
+      {
+        "page": 4,
+        "chars": 1197,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 5,
+        "chars": 1264,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 6,
+        "chars": 2203,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 7,
+        "chars": 2492,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 8,
+        "chars": 2421,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 9,
+        "chars": 1522,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 10,
+        "chars": 2170,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 11,
+        "chars": 2031,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 12,
+        "chars": 1849,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 13,
+        "chars": 1729,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 14,
+        "chars": 1802,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 15,
+        "chars": 2152,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 16,
+        "chars": 2116,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 17,
+        "chars": 2128,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 18,
+        "chars": 1717,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 19,
+        "chars": 1906,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 20,
+        "chars": 1706,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 21,
+        "chars": 2023,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 22,
+        "chars": 2326,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 23,
+        "chars": 1415,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": [
+          {
+            "bbox": [
+              155.0,
+              380.5,
+              440.0,
+              548.2
+            ],
+            "rows": 8,
+            "cols": 4
+          }
+        ]
+      },
+      {
+        "page": 24,
+        "chars": 1472,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": [
+          {
+            "bbox": [
+              93.4,
+              512.3,
+              525.8,
+              763.8
+            ],
+            "rows": 3,
+            "cols": 2
+          }
+        ]
+      },
+      {
+        "page": 25,
+        "chars": 1798,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 26,
+        "chars": 1787,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": [
+          {
+            "bbox": [
+              93.4,
+              319.8,
+              518.8,
+              469.1
+            ],
+            "rows": 4,
+            "cols": 5
+          }
+        ]
+      },
+      {
+        "page": 27,
+        "chars": 1689,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 28,
+        "chars": 1855,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 29,
+        "chars": 1842,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 30,
+        "chars": 620,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 31,
+        "chars": 1599,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 32,
+        "chars": 600,
+        "images": 0,
+        "low_text": false,
+        "likely_scanned": false,
+        "tables": []
+      },
+      {
+        "page": 33,
+        "chars": 0,
+        "images": 1,
+        "low_text": true,
+        "likely_scanned": true,
+        "tables": []
+      }
+    ]
+  }
+}

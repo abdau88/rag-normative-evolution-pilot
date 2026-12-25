@@ -1,0 +1,13 @@
+# Rahasia (API key)
+.env
+
+# PDF asli institusi (tidak didistribusikan)
+data/raw/*.pdf
+
+# Dokumen kerja lokal (isi .docx sudah dipindah ke README.md)
+*.docx
+*.png
+
+# Python
+__pycache__/
+*.pyc

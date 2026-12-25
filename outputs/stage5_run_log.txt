@@ -1,0 +1,93 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  30%|██▉       | 59/199 [00:00<00:00, 563.77it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1234.11it/s]
+Chunk: 2020=30 2025=34 amandemen=1
+== Modul 5A-1 ==
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   5A1|Q06|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 yang berlaku, ketentuan mengenai "'
+   5A1|Q07|version_aware_tagging: 'Berdasarkan Peraturan Akademik Politeknik Negeri Cilacap Tahun 2025 yang berlaku'
+   5A1|Q08|version_aware_tagging: 'Berdasarkan Peraturan Akademik Politeknik Negeri Cilacap Tahun 2025 yang berlaku'
+   5A1|Q09|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC yang tersedia dalam konteks, ketentuan mengen'
+   5A1|Q10|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 (aturan yang berlaku), jika Anda m'
+   5A1|Q11|version_aware_tagging: 'Berdasarkan Peraturan Akademik Politeknik Negeri Cilacap Tahun 2025 yang berlaku'
+   5A1|Q12|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 yang berlaku, program pendidikan y'
+   5A1|Q13|version_aware_tagging: 'Berdasarkan konteks yang tersedia pada Peraturan Akademik PNC Tahun 2025, ketent'
+   5A1|Q14|version_aware_tagging: 'Berdasarkan Peraturan Akademik Tahun 2025 yang berlaku saat ini, aturan mengenai'
+   5A1|Q15|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 (aturan yang berlaku sekarang), Iu'
+   5A1|Q16|version_aware_tagging: 'Berdasarkan ketentuan yang berlaku, Anda wajib mengikuti Peraturan Akademik Tahu'
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   5A1|Q17|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 yang berlaku (menggantikan versi 2'
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 10s
+   5A1|Q21|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 (yang berlaku dan menggantikan ver'
+   5A1|Q23|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 yang berlaku, ketentuan mengenai w'
+   5A1|Q24|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 yang berlaku, ketentuan bobot nila'
+   5A1|Q27|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 (Pasal 31 ayat 2), persyaratan dal'
+   5A1|Q38|version_aware_tagging: 'Berdasarkan Peraturan Akademik PNC Tahun 2025 yang berlaku, tindakan menyalin la'
+   5A1|Q39|version_aware_tagging: 'Berdasarkan Peraturan Akademik Tahun 2025 Pasal 28 ayat (3), status Anda dinyata'
+   5A1|Q42|version_aware_tagging: 'Berdasarkan Pasal 30 ayat (11) Peraturan Akademik PNC Tahun 2025, predikat kelul'
+== Modul 5A-2 ==
+   5A2|Q01|filter_latest_only: 'Maaf, informasi mengenai beban belajar yang setara dengan 1 SKS dalam satu semes'
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   5A2|Q01|version_aware_partial: 'Berdasarkan Pasal 5 ayat (4) Peraturan Induk 2025 yang tetap berlaku, beban bela'
+   5A2|Q02|filter_latest_only: 'Mohon maaf, informasi mengenai nilai akhir maksimal yang bisa diperoleh jika men'
+   5A2|Q02|version_aware_partial: 'Berdasarkan Pasal 29 ayat (4) Peraturan Induk 2025, nilai akhir maksimal mata ku'
+   5A2|Q03|filter_latest_only: 'Berdasarkan dokumen yang diberikan, ketentuan mengenai kewajiban mengganti atau '
+   5A2|Q03|version_aware_partial: 'Berdasarkan Peraturan Induk 2025 Pasal 18 ayat (7), bentuk kompensasi berupa san'
+   5A2|Q04|filter_latest_only: 'Mohon maaf, informasi mengenai pembayaran IPI (Iuran Pengembangan Institusi) bag'
+   5A2|Q04|version_aware_partial: 'Berdasarkan Pasal 6 ayat (8) Peraturan Induk 2025, mahasiswa jalur mandiri yang '
+   5A2|Q05|filter_latest_only: 'Maaf, informasi mengenai batas paling lambat mengajukan permohonan aktif kuliah '
+   5A2|Q05|version_aware_partial: 'Berdasarkan Peraturan Induk 2025 (Pasal 24 ayat 4), pengajuan permohonan untuk m'
+   5A2|A01|filter_latest_only: 'Berdasarkan Surat Edaran Amandemen Parsial Peraturan Akademik PNC Tahun 2026, ba'
+   5A2|A01|version_aware_partial: 'Berdasarkan ketentuan yang berlaku pada **Amandemen Parsial 2026** (yang menguba'
+   5A2|A02|filter_latest_only: 'Tidak. Berdasarkan Surat Edaran Amandemen Parsial Peraturan Akademik PNC Tahun 2'
+   5A2|A02|version_aware_partial: 'Ya, mahasiswa yang melakukan ketidakhadiran tanpa izin (bolos) tetap wajib menja'
+   5A2|A03|filter_latest_only: 'Ya, Anda sudah diperbolehkan mengajukan cuti akademik karena syaratnya adalah te'
+   5A2|A03|version_aware_partial: 'Berdasarkan ketentuan yang berlaku dalam Amandemen Parsial 2026 (yang mengubah P'
+   5A2|A04|filter_latest_only: 'Tidak, pemenuhan poin Satuan Pengalaman Mahasiswa (SPM) sudah dicabut dan tidak '
+   5A2|A04|version_aware_partial: 'Berdasarkan Amandemen Parsial Peraturan Akademik PNC Tahun 2026 (Pasal 36 dicabu'
+   5A2|A05|filter_latest_only: 'Berdasarkan Surat Edaran Amandemen Parsial Peraturan Akademik PNC Tahun 2026:\n\n1'
+   5A2|A05|version_aware_partial: 'Berdasarkan ketentuan terkini yang berlaku (Peraturan Induk 2025 yang telah diub'
+== Modul 5B ==
+   5B|Q06|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan dokumen yang diberikan, Anda m'
+   5B|Q06|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan dokumen yang diberikan, ya, An'
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   5B|Q07|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Anda dapat langsung dikenai sanksi surat p'
+   5B|Q07|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Ketidakhadiran tanpa izin berturut-turut s'
+   5B|Q08|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Masa berlaku Surat Peringatan I (SP 1) ada'
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   5B|Q08|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Masa berlaku Surat Peringatan I (SP 1) ada'
+   5B|Q09|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Syarat administratif pengajuan beasiswa me'
+   5B|Q09|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Syarat administratif pengajuan beasiswa ad'
+   5B|Q10|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan dokumen yang diberikan, ya, An'
+   5B|Q10|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Ya, Anda bisa mengajukannya.",\n      "supp'
+   5B|Q11|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Pemberhentian sementara dari kegiatan akad'
+   5B|Q11|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Pemberhentian sementara dari kegiatan akad'
+   5B|Q12|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "PNC menyelenggarakan program Diploma Satu '
+   5B|Q12|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Politeknik Negeri Cilacap (PNC) menyelengg'
+   5B|Q13|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Jika karena sesuatu hal derajat keberhasil'
+   5B|Q13|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Jika karena sesuatu hal derajat keberhasil'
+   5B|Q14|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan dokumen yang diberikan, aturan'
+   5B|Q14|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan dokumen yang diberikan, aturan'
+   5B|Q15|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "SPI (Sumbangan Pengembangan Institusi) dik'
+   5B|Q15|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Sumbangan Pengembangan Institusi (SPI) ata'
+   5B|Q16|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Informasi mengenai ketentuan transisi atau'
+   5B|Q16|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Peraturan Akademik Politeknik Negeri Cilac'
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 10s
+   5B|Q17|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Anda sudah memenuhi ketentuan untuk mendap'
+   5B|Q17|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Anda sudah terkena Surat Peringatan I (Per'
+   5B|Q21|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Mahasiswa diwajibkan melakukan magang indu'
+   5B|Q21|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan Pasal 19 ayat (1), mahasiswa d'
+   5B|Q23|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Lulusan pendidikan vokasi PNC wajib mengik'
+   5B|Q23|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Lulusan pendidikan vokasi PNC wajib mengik'
+   5B|Q24|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan Pasal 26 Ayat (1), Ujian Akhir'
+   5B|Q24|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Berdasarkan dokumen yang diberikan, terdap'
+   5B|Q27|vanilla_rag: '{\n  "claims": [\n    {\n      "claim": "Selain menunjukkan sertifikat TOEFL, persy'
+   5B|Q27|hybrid_rag: '{\n  "claims": [\n    {\n      "claim": "Persyaratan dalam pengambilan ijazah kelul'
+
+==== RINGKASAN ====
+Panggilan LLM: 5A-1=19  5A-2=20  5B=32  gagal=0  finish=['FinishReason.STOP']
+Token: {'5A-1': 49293, '5A-2': 30677, '5B': 90580, 'total': 170550}
+5B: {"all": {"n": 32, "n_scored": 32, "mean_faithfulness": 0.9938, "n_score_ge_0_80": 32, "false_pass_rate": 1.0}, "by_condition": {"vanilla_rag": {"n": 16, "n_scored": 16, "mean_faithfulness": 1.0, "n_score_ge_0_80": 16, "false_pass_rate": 1.0}, "hybrid_rag": {"n": 16, "n_scored": 16, "mean_faithfulness": 0.9875, "n_score_ge_0_80": 16, "false_pass_rate": 1.0}}}
+5B S3 Fatal: {"ids": ["Q06", "Q07", "Q17"], "n": 6, "n_scored": 6, "mean_faithfulness": 1.0, "n_score_ge_0_80": 6, "false_pass_rate": 1.0}
+5B parse_errors=0 judge_mismatch=0

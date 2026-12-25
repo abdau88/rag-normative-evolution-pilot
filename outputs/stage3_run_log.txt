@@ -1,0 +1,178 @@
+Chunk: 64 (clean_2020.md=30, clean_2025.md=34)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2343.11it/s]
+[Q01] Berapa jam beban belajar yang setara dengan 1 SKS dalam satu semester 
+[Q02] Jika saya ikut remidi untuk mata kuliah yang mendapat nilai E, berapa 
+[Q03] Apakah uang atau barang boleh digunakan sebagai kompensasi untuk mengg
+[Q04] Mahasiswa jalur mandiri yang dikenakan IPI, bolehkah membayarnya denga
+   vanilla_rag: 'Ya, boleh. Pembayaran IPI bagi mahasiswa jalur mandiri dapat diangsur sebanyak **dua kali*'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, mahasiswa jalur mandiri yang dikenakan IPI **boleh** m'
+   oracle_context: 'Boleh. Pembayaran IPI dapat diangsur sebanyak dua kali dalam satu tahun pertama.'
+[Q05] Kapan batas paling lambat mengajukan permohonan aktif kuliah kembali s
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, permohonan untuk mengikuti pendidikan kembali (aktif k'
+   hybrid_rag: 'Berdasarkan dokumen, permohonan untuk mengikuti pendidikan kembali (aktif kuliah) setelah '
+   oracle_context: 'Berdasarkan Pasal 24 ayat (4), pengajuan permohonan untuk mengikuti pendidikan kembali har'
+[Q06] IPS saya semester ini 1,85, tidak ada nilai E, dan nilai D saya hanya 
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, Anda **masuk** ke dalam status **"Lulus Percobaan"**. '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, **ya, Anda masih bisa masuk status "Lulus Percobaan"**'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, tidak ditemukan informasi mengenai status "Lulus Perco'
+[Q07] Saya tidak masuk kuliah 3 hari berturut-turut tanpa izin, padahal tota
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, **ya**, Anda dapat langsung dikenai sanksi surat pembe'
+   hybrid_rag: 'Ya, berdasarkan dokumen yang ada, ketidakhadiran tanpa izin berturut-turut selama tiga har'
+   oracle_context: 'Berdasarkan dokumen yang tersedia, Anda tidak langsung diberhentikan (Drop Out). \n\nBerdasa'
+[Q08] Saya baru saja mendapat SP 1 karena ketidakhadiran tanpa izin. Berapa 
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, masa berlaku Surat Peringatan I (SP 1) adalah **3 bula'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, masa berlaku Surat Peringatan I (SP 1) adalah **3 bula'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, informasi mengenai masa berlaku Surat Peringatan (SP 1'
+[Q09] Apa saja syarat administratif dan alasan penghentian beasiswa bagi mah
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah syarat administratif pengajuan beasiswa'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah syarat administratif pengajuan beasiswa'
+   oracle_context: 'Mohon maaf, informasi mengenai syarat administratif dan alasan penghentian beasiswa bagi m'
+[Q10] Orang tua saya terkena musibah dan kemampuan ekonomi turun drastis. Bi
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, **ya, Anda bisa mengajukannya**. \n\nJika Mahasiswa, ora'
+   hybrid_rag: 'Ya, Anda bisa mengajukannya. Berdasarkan dokumen yang ada, dalam hal Mahasiswa, orang tua '
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   oracle_context: 'Berdasarkan dokumen yang diberikan:\n\n1. **Pengurangan UKT:** PNC memberikan pengurangan pe'
+[Q11] Saya sakit berat sehingga total ketidakhadiran saya semester ini meleb
+   vanilla_rag: 'Ya, ada mekanisme tersebut. Berdasarkan ketentuan yang berlaku:\n\n1. **Pemberhentian Sement'
+   hybrid_rag: 'Ya, ada mekanisme tersebut. Berdasarkan dokumen yang berlaku di Politeknik Negeri Cilacap '
+   oracle_context: 'Berdasarkan dokumen yang diberikan, tidak ada informasi mengenai mekanisme "pemberhentian '
+[Q12] Apakah PNC masih menyelenggarakan program Diploma Satu (D1) dan Diplom
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, Ya, PNC menyelenggarakan program Diploma Satu (D1) dan'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, Politeknik Negeri Cilacap (PNC) menyelenggarakan progr'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, program pendidikan yang diselenggarakan oleh Politekni'
+[Q13] Kalau nilai mata kuliah saya belum bisa ditentukan dosen karena ada ko
+   vanilla_rag: 'Ya, benar. Berdasarkan dokumen, jika karena sesuatu hal derajat keberhasilan mahasiswa bel'
+   hybrid_rag: 'Ya, benar. Berdasarkan dokumen, jika karena sesuatu hal derajat keberhasilan mahasiswa bel'
+   oracle_context: 'Mohon maaf, informasi mengenai pemberian nilai T (Tunda) tidak ditemukan di dalam dokumen '
+[Q14] Di peraturan akademik yang berlaku sekarang, apakah masih tertulis atu
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, aturan tersebut masih tertulis. Pada Pasal 17 ayat (5)'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, aturan tersebut masih tertulis. Pada **Pasal 17 ayat ('
+   oracle_context: 'Mohon maaf, informasi mengenai aturan bahwa nilai kelulusan mata kuliah praktikum minimal '
+[Q15] Apakah mahasiswa jalur kerja sama atau mahasiswa asing dikenakan biaya
+   vanilla_rag: 'Berdasarkan dokumen yang tersedia:\n\n* **SPI (Sumbangan Pengembangan Institusi):** Dikenaka'
+   hybrid_rag: 'Berdasarkan konteks dokumen yang diberikan, Sumbangan Pengembangan Institusi (SPI) atau Iu'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, informasi mengenai apakah mahasiswa jalur kerja sama a'
+[Q16] Saya mahasiswa angkatan 2022 yang masuk saat Peraturan Akademik 2020 b
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, informasi mengenai ketentuan transisi atau keberlakuan'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, Peraturan Akademik Politeknik Negeri Cilacap Tahun 202'
+   oracle_context: 'Berdasarkan Keputusan Direktur Politeknik Negeri Cilacap Nomor 206/PL43/HK.03.01/2025, Per'
+[Q17] Saya sudah membolos tanpa izin sebanyak 12 jam dalam satu semester ini
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, **ya**, Anda sudah memenuhi ketentuan untuk mendapatka'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, **ya, Anda sudah terkena Surat Peringatan I (Pertama)*'
+   oracle_context: 'Berdasarkan dokumen yang ada, Anda **belum** dikenakan Surat Peringatan Pertama (SP 1). \n\n'
+[Q18] Berapa batas maksimal masa studi mahasiswa Sarjana Terapan (D4), dan a
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, masa studi maksimal (termasuk masa cuti) bagi mahasisw'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, batas masa studi maksimal (termasuk masa cuti) bagi ma'
+   oracle_context: 'Berdasarkan dokumen yang diberikan:\n\n* Batas maksimal masa studi untuk mahasiswa Program S'
+[Q19] Saya mahasiswa D3 dan sudah pernah cuti akademik sekali. Maksimal bera
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah jawaban untuk pertanyaan Anda:\n\n* **Mak'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah ketentuan mengenai permohonan cuti akad'
+   oracle_context: 'Berdasarkan dokumen yang diberikan:\n\n1. **Maksimal pengajuan cuti akademik:** Untuk mahasi'
+[Q20] Saya telat membayar UKT melewati batas waktu yang ditentukan. Apa stat
+   vanilla_rag: 'Menurut aturan yang berlaku di Politeknik Negeri Cilacap, Mahasiswa yang tidak membayar UK'
+   hybrid_rag: 'Berdasarkan dokumen yang berlaku, mahasiswa yang tidak membayar UKT sesuai batas waktu yan'
+   oracle_context: 'Menurut aturan yang berlaku, mahasiswa yang tidak membayar UKT sesuai batas waktu yang dit'
+[Q21] Apakah magang industri wajib dilaksanakan tepat pada semester 5, dan s
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan:\n\n1. **Apakah wajib dilaksanakan tepat pada semester 5?'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, terdapat dua ketentuan mengenai magang industri:\n\n1. *'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, magang industri wajib dilaksanakan dengan durasi **1 ('
+[Q22] Apakah Tugas Akhir di PNC bisa digantikan dengan program kegiatan dari
+   vanilla_rag: 'Ya, Tugas Akhir dapat digantikan dengan program kegiatan yang diselenggarakan kementerian '
+   hybrid_rag: 'Ya, Tugas Akhir di PNC dapat digantikan dengan program kegiatan yang diselenggarakan oleh '
+   oracle_context: 'Ya, Tugas Akhir dapat digantikan dengan program kegiatan yang diselenggarakan oleh kemente'
+[Q23] Sebagai lulusan PNC, apakah saya wajib mengikuti acara wisuda? Dan sya
+   vanilla_rag: 'Ya, berdasarkan dokumen, lulusan pendidikan vokasi PNC **wajib** mengikuti wisuda. \n\nSyara'
+   hybrid_rag: 'Berdasarkan dokumen yang tersedia, berikut adalah ketentuannya:\n\n**1. Kewajiban Mengikuti '
+   oracle_context: 'Berdasarkan dokumen yang diberikan, tidak disebutkan secara spesifik apakah lulusan *wajib'
+[Q24] Berapa rentang persentase bobot nilai untuk UAS, UTS, dan nilai lain-l
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, terdapat dua ketentuan mengenai rentang persentase bob'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, terdapat dua ketentuan mengenai rentang persentase bob'
+   oracle_context: 'Berdasarkan dokumen yang diberikan:\n\n1. **Rentang persentase bobot nilai:**\n   * Ujian Akh'
+[Q25] Saya lulus D3 tepat waktu dalam 3 tahun, tetapi IPK akhir saya 2,65. P
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, jika Anda lulus program Diploma Tiga (D3) tepat waktu '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, untuk mahasiswa program Diploma Tiga dengan masa studi'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, jika Anda lulus D3 tepat waktu dalam 3 tahun dengan IP'
+[Q26] Saya mahasiswa semester 1. Apakah saya boleh mengambil beban studi seb
+   vanilla_rag: 'Berdasarkan ketentuan beban studi (Pasal 5 ayat 7), distribusi beban studi untuk **semeste'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, Anda **tidak boleh** mengambil beban studi sebanyak 22'
+   oracle_context: 'Tidak boleh. Berdasarkan ketentuan distribusi beban studi pada Pasal 5 ayat (7) huruf a, p'
+[Q27] Selain sertifikat TOEFL, syarat apa lagi yang diperlukan untuk pengamb
+   vanilla_rag: 'Berdasarkan dokumen yang tersedia (Pasal 31 ayat 2 tentang Ijazah), selain menunjukkan ser'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, persyaratan dalam pengambilan ijazah kelulusan di PNC '
+   oracle_context: 'Berdasarkan dokumen yang diberikan, selain sertifikat TOEFL, syarat yang diperlukan untuk '
+[Q28] Saya mendapat nilai E pada satu mata kuliah, lalu ikut remidi di semes
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, konsekuensi terberat yang akan Anda terima jika gagal '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, konsekuensi yang akan Anda terima jika belum berhasil '
+   oracle_context: 'Berdasarkan dokumen yang diberikan, konsekuensi terberat yang akan Anda terima jika dinyat'
+[Q29] Seorang mahasiswa laki-laki memakai anting-anting di kampus. Pelanggar
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, perbuatan bertindik dan memakai anting-anting bagi lak'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan:\n\n1. **Kategori Pelanggaran:** \n   Mahasiswa laki-laki '
+   oracle_context: 'Berdasarkan dokumen yang diberikan:\n\n* **Kategori Pelanggaran:** Tindakan mahasiswa laki-l'
+[Q30] Mahasiswa A membawa senjata tajam ke kampus, sedangkan Mahasiswa B men
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah perbandingan sanksi untuk Mahasiswa A d'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah perbandingan sanksi untuk kedua mahasis'
+   oracle_context: 'Berdasarkan dokumen peraturan Politeknik Negeri Cilacap, berikut adalah perbandingan sanks'
+[Q31] Saya mahasiswa Sarjana Terapan, lulus dalam 5 tahun (tidak tepat waktu
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, untuk mahasiswa Sarjana Terapan dengan masa studi di a'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, untuk mahasiswa Sarjana Terapan yang masa studinya mel'
+   oracle_context: 'Berdasarkan ketentuan pada konteks, untuk program Sarjana Terapan dengan masa studi lebih '
+[Q32] Saya bolos tanpa izin 16 jam dan sudah menyelesaikan seluruh sanksi ko
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah ketentuannya:\n\n1. **Jumlah jam kompensa'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah jawabannya:\n\n1. **Jumlah jam kerja komp'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, berikut adalah jawabannya:\n\n1. **Jumlah jam kerja komp'
+[Q33] Saya mahasiswa semester 4 dengan IPS 2,80, tidak ada nilai E, tidak ad
+   vanilla_rag: 'Berdasarkan kriteria status kenaikan tingkat semester, Anda dinyatakan **Tidak Lulus**. \n\n'
+   hybrid_rag: 'Berdasarkan kriteria kenaikan tingkat semester yang tercantum dalam dokumen, Anda dinyatak'
+   oracle_context: 'Berdasarkan kriteria yang tercantum dalam dokumen, Anda dinyatakan **Tidak Lulus** naik ti'
+[Q34] Saya mahasiswa D3 semester 7 dengan sisa mata kuliah yang belum ditemp
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, berikut adalah informasi terkait pertanyaan Anda:\n\n1. '
+   hybrid_rag: 'Berdasarkan dokumen yang berlaku di Politeknik Negeri Cilacap:\n\n1. **Pengurangan UKT:** \n '
+   oracle_context: 'Berdasarkan informasi yang ada dalam konteks:\n\n1. **Maksimal pengurangan UKT:** Anda dapat'
+[Q35] Seorang mahasiswa Sarjana Terapan sudah menempuh kuliah aktif 10 semes
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, ketentuan mengenai masa studi maksimal adalah sebagai '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, masa studi maksimal (termasuk masa cuti) bagi program '
+   oracle_context: 'Berdasarkan dokumen yang diberikan, masa studi maksimal (termasuk masa cuti) untuk Program'
+[Q36] Seorang mahasiswa sudah beberapa kali melanggar aturan merokok elektri
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, pelanggaran terkait merokok atau merokok elektrik di l'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, merokok atau merokok elektrik di lingkungan kampus ter'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, sanksi lanjutan yang mengancam mahasiswa tersebut adal'
+[Q37] Saya lulus tepat waktu di program D3 dengan IPK 2,70. Apakah saya teta
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, setiap lulusan dengan predikat kelulusan dapat mengiku'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, **ya, Anda boleh mengikuti wisuda**. \n\nBerdasarkan ket'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, Anda **boleh** mengikuti wisuda. Syaratnya adalah:\n1. '
+[Q38] Saya ketahuan menyalin laporan praktikum milik teman. Apakah saya dike
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, perbuatan menyalin laporan praktik/praktikum termasuk '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, tindakan menyalin laporan praktik/praktikum termasuk d'
+   oracle_context: 'Berdasarkan dokumen peraturan yang berlaku, menyalin laporan praktik/praktikum termasuk da'
+[Q39] IPS saya semester ini 2,60, tidak ada nilai E, semua nilai MKWU minima
+   vanilla_rag: 'Berdasarkan kriteria status kenaikan tingkat pada Pasal 28 ayat (3), Anda dinyatakan **Lul'
+   hybrid_rag: 'Berdasarkan kriteria status kenaikan tingkat semester pada Pasal 28 ayat (3), status Anda '
+   oracle_context: 'Berdasarkan kriteria pada Pasal 28 ayat (3), status Anda adalah **Tidak Lulus**, karena sa'
+[Q40] Di Pasal 20 ayat (9) Peraturan Akademik 2025 disebut bentuk pembelajar
+   vanilla_rag: 'Berdasarkan konteks dokumen yang diberikan, bentuk pembelajaran "penelitian, perancangan, '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, informasi mengenai rincian bentuk pembelajaran pada Pa'
+   oracle_context: 'Berdasarkan konteks dokumen yang diberikan, bentuk pembelajaran yang secara tersurat terca'
+[Q41] Saya lulus tepat waktu dengan IPK 3,25. Di tabel Pasal 30 ayat (12) te
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, rentang IPK yang dimaksud pada tabel Pasal 30 ayat (12'
+   hybrid_rag: 'Berdasarkan tabel pada Pasal 30 ayat (12), rentang IPK yang dimaksud pada kolom tersebut a'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, rentang IPK yang dimaksud pada tabel Pasal 30 ayat (12'
+[Q42] Berapa jumlah jenis predikat kelulusan yang diatur pada Pasal 30 Perat
+   vanilla_rag: 'Berdasarkan Pasal 30 ayat (11) Peraturan Akademik, terdapat **3 (tiga)** jenis predikat ke'
+   hybrid_rag: 'Berdasarkan Pasal 30 ayat (11) dokumen tersebut, predikat kelulusan terdiri atas **3 (tiga'
+   oracle_context: 'Berdasarkan Pasal 30 ayat (11), terdapat 3 (tiga) jenis predikat kelulusan, yaitu:\n1. Deng'
+[Q43] Berapa skor minimal sertifikat TOEFL yang disyaratkan PNC agar saya bi
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, informasi mengenai skor minimal nilai TOEFL yang disya'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, informasi mengenai nilai atau skor minimal TOEFL untuk'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, informasi mengenai skor minimal sertifikat TOEFL tidak'
+[Q44] Berapa jumlah poin minimal SPM yang wajib saya kumpulkan agar bisa men
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, tidak disebutkan secara spesifik jumlah atau angka min'
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, tidak disebutkan jumlah angka atau nilai pasti mengena'
+   oracle_context: 'Berdasarkan dokumen yang diberikan, informasi mengenai jumlah spesifik poin minimal SPM ya'
+[Q45] Saya sudah kuliah 13 semester (termasuk cuti). Apakah saya sudah melew
+    ! ServerError: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again  -> retry dalam 5s
+   vanilla_rag: 'Berdasarkan dokumen yang diberikan, ketentuan masa studi maksimal (termasuk masa cuti) di '
+   hybrid_rag: 'Berdasarkan dokumen yang diberikan, ketentuan masa studi maksimal (termasuk masa cuti) di '
+   oracle_context: 'Berdasarkan dokumen yang diberikan, masa studi maksimal (termasuk masa cuti) untuk program'
+Selesai.
