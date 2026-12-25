@@ -15,31 +15,55 @@ Sistem Retrieval-Augmented Generation (RAG) bekerja dengan cara mencari potongan
 
 Agar pembaca mudah mengikuti prosesnya dari awal sampai akhir, eksperimen dibagi menjadi lima tahap berurutan yang dapat dijalankan ulang secara lokal. Setiap tahap memisahkan skrip eksekusi dari kunci jawaban evaluasi agar tidak terjadi kebocoran data (data leakage).
 
-```
-[data/raw/] PDF Asli (perak2020.pdf + perak2025.pdf)
-   │
-   ▼
-TAHAP 1 (scripts/stage1_audit.py)
-   Audit teknis PDF: pisahkan cacat file (noise) vs perubahan aturan asli
-   │
-   ▼
-TAHAP 2 (scripts/stage2_prepare_corpus.py + penyusunan soal)
-   2A: Bersihkan teks ke Markdown (0 token hilang) → clean_2020.md & clean_2025.md
-   2B: Susun 45 soal uji dalam 5 klaster (K0–K4) → benchmarks/questions_45.json
-   │
-   ▼
-TAHAP 3 (scripts/stage3_run_experiment.py)
-   Gabung 64 potongan teks (chunk) → jalankan 3 skenario uji (135 inferensi):
-   (1) Vanilla RAG  |  (2) Hybrid RAG (BM25 + Dense)  |  (3) Oracle Context
-   │
-   ▼
-TAHAP 4 (Evaluasi Blind & Analisis Error)
-   Beri nilai akurasi, petakan 9 kode error + 3 tingkat keparahan (S1–S3)
-   │
-   ▼
-TAHAP 5 (scripts/stage5_stress_test.py)
-   Uji ketahanan solusi teknis praktis & audit metrik evaluasi:
-   5A-1: Label Versi + Prompt  |  5A-2: Amandemen Parsial 2026  |  5B: Audit Faithfulness
+```mermaid
+flowchart TD
+    RAW[("📄 <b>data/raw/</b><br/>PDF asli<br/>perak2020.pdf + perak2025.pdf")]
+
+    subgraph T1["TAHAP 1 · Audit Teknis — scripts/stage1_audit.py"]
+        A1["Audit teknis PDF<br/>pisahkan cacat file (noise) vs perubahan aturan asli"]
+    end
+
+    subgraph T2["TAHAP 2 · Korpus & Benchmark — scripts/stage2_prepare_corpus.py"]
+        A2A["<b>2A</b> · Bersihkan teks ke Markdown<br/>(0 token hilang)"]
+        A2B["<b>2B</b> · Susun 45 soal uji<br/>5 klaster K0–K4"]
+        C1[("clean_2020.md<br/>clean_2025.md")]
+        C2[("benchmarks/<br/>questions_45.json")]
+        A2A --> C1
+        A2B --> C2
+    end
+
+    subgraph T3["TAHAP 3 · Eksperimen — scripts/stage3_run_experiment.py"]
+        IDX["Indeks gabungan 64 chunk<br/>(1.800 karakter, overlap 300)"]
+        V["(1) Vanilla RAG<br/>dense cosine"]
+        H["(2) Hybrid RAG<br/>BM25 + dense, RRF"]
+        O["(3) Oracle Context<br/>pasal 2025 yang benar"]
+        IDX --> V & H
+    end
+
+    subgraph T4["TAHAP 4 · Evaluasi Blind & Analisis Error"]
+        E4["Nilai akurasi 135 inferensi<br/>9 kode error · keparahan S1–S3"]
+    end
+
+    subgraph T5["TAHAP 5 · Stress-Test & Audit Metrik — scripts/stage5_stress_test.py"]
+        M1["<b>5A-1</b><br/>Label versi + prompt"]
+        M2["<b>5A-2</b><br/>Amandemen parsial 2026"]
+        M3["<b>5B</b><br/>Audit Faithfulness"]
+    end
+
+    RAW --> A1
+    A1 --> A2A & A2B
+    C1 --> IDX
+    C1 --> O
+    C2 --> V & H & O
+    V & H & O --> E4
+    E4 --> M1 & M2 & M3
+
+    classDef data fill:#eef2f7,stroke:#64748b,color:#0f172a;
+    classDef step fill:#ffffff,stroke:#94a3b8,color:#0f172a;
+    classDef cond fill:#f8fafc,stroke:#475569,color:#0f172a;
+    class RAW,C1,C2 data;
+    class A1,A2A,A2B,IDX,E4 step;
+    class V,H,O,M1,M2,M3 cond;
 ```
 
 ### Struktur Direktori Repositori
